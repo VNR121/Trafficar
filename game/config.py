@@ -1,0 +1,91 @@
+# Константы игры.
+WINDOW_W = 1480
+WINDOW_H = 750
+FPS = 90
+
+CELL_SIZE = 32
+GRID_W = 80
+GRID_H = 60
+
+BG_COLOR = (30, 30, 35)
+GRID_COLOR = (45, 45, 50)
+ROAD_COLOR = (80, 80, 85)
+RESIDENTIAL_COLOR = (210, 185, 105)
+OFFICE_COLOR = (100, 145, 205)
+COMMERCIAL_COLOR = (205, 105, 125)
+BUILDING_BORDER = (40, 40, 40)
+CAR_COLOR = (225, 225, 225)
+CAR_SELECTED = (255, 220, 0)
+BUS_COLOR = (100, 200, 100)
+ROUTE_COLOR = (255, 220, 0)
+BUS_STOP_COLOR = (60, 160, 250)
+SIGN_NO_ENTRY = (200, 60, 60)
+SIGN_STOP = (230, 230, 230)
+TRAFFIC_LIGHT_GREEN = (0, 220, 0)
+TRAFFIC_LIGHT_RED = (220, 30, 30)
+
+# Цвета приоритетов сторон (1..4)
+PRIORITY_COLORS = {
+    1: (80, 230, 100),   # главная
+    2: (240, 220, 80),   # обычная
+    3: (250, 150, 60),   # второстепенная
+    4: (235, 80, 80),    # уступает всем
+}
+DEFAULT_SIDE_PRIORITY = 2
+
+# Машины
+CAR_SPEED = 80.0
+CAR_LENGTH = 12
+CAR_ACCEL = 220.0
+CAR_SPACING = 20.0
+LANE_OFFSET = 7.0
+SPAWN_INTERVAL = 1.2
+MAX_CARS = 200
+MAX_CARS_LIMIT = 400
+STOP_LINE_FACTOR = 0.78   # стоп-линия до въезда в клетку перекрёстка
+
+# Восстановление после застревания
+STUCK_REROUTE_TIME = 4.0
+STUCK_REMOVE_TIME = 15.0
+
+# Светофор
+LIGHT_PHASE_TIME = 5.0
+
+# Автобус
+BUS_SPEED = 65.0
+BUS_STOP_TIME = 2.0
+
+# Камера
+MIN_ZOOM = 0.4
+MAX_ZOOM = 3.0
+ZOOM_STEP = 0.12
+
+# Панель
+TOOLBAR_HEIGHT = 64
+
+# Инструменты
+TOOL_SELECT = "select"
+TOOL_ROAD = "road"
+TOOL_RESIDENTIAL = "residential"
+TOOL_OFFICE = "office"
+TOOL_COMMERCIAL = "commercial"
+TOOL_TRAFFIC_LIGHT = "traffic_light"
+TOOL_SIGN_NO_ENTRY = "no_entry"
+TOOL_SIGN_STOP = "stop"
+TOOL_ONE_WAY = "one_way"
+TOOL_PRIORITY = "priority"
+TOOL_BUS_STOP = "bus_stop"
+TOOL_DELETE = "delete"
+
+# Виды клеток
+EMPTY = 0
+ROAD = 1
+BUILDING = 2
+
+BUILDING_AREA_EXPONENT = 1.3
+MAX_BUSES_ON_ROUTE = 20
+CONTRAST_MIN = 0.5
+CONTRAST_MAX = 1.5
+CONTRAST_STEP = 0.05
+
+STOP_SIGN_PAUSE = 0.5
